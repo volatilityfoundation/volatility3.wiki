@@ -1,4 +1,3 @@
 **Volatility 3 Wiki**
 
-* [Meeting Notes](meetings.md)
-* [Open Issues](issues.md)
+Please see the [Volatility 3 section of the Devwiki](https://github.com/volatilityfoundation/devwiki/wiki/Volatility3).
